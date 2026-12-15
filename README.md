@@ -15,8 +15,6 @@ It brings **Codex, Claude, hosted models, project handoffs, and explicit local G
 
 **[Architecture](#architecture) · [Benchmarks](#measured-results) · [Run it](#getting-started) · [Design decisions](#decisions-i-made)**
 
-What 12 handoff runs showed: [Three terminal replies were incomplete](https://khanhpham.dev/harness.html).
-
 ## The workspace
 
 ![Harness desktop workspace with project selection, model and effort controls, account usage, and session history](docs/media/workspace.png)
